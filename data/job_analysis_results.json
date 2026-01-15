@@ -1,0 +1,29 @@
+[
+    {
+        "id": 1,
+        "timestamp": "2026-01-15T20:12:27.759730",
+        "original_text": "Job Title: Data Analyst\n\nExperience Required: 3\u20134 Years\n\nJob Summary:\n\nWe are seeking a skilled Data Analyst with 3\u20134 years of experience to collect, analyze, and interpret complex datasets to support business decision-making. The ideal candidate will have strong analytical abilities, technical expertise, and excellent communication skills to translate data insights into actionable recommendations.\n\nKey Responsibilities:\n\nCollect, clean, and analyze structured and unstructured data from multiple sources\n\nDevelop dashboards, reports, and visualizations to present insights clearly\n\nIdentify trends, patterns, and opportunities to improve business performance\n\nCollaborate with cross-functional teams to understand data requirements\n\nEnsure data accuracy, consistency, and integrity\n\nTechnical Skills:\n\nProficiency in SQL for data querying and manipulation\n\nStrong knowledge of Excel (advanced formulas, pivot tables)\n\nExperience with data visualization tools such as Power BI or Tableau\n\nWorking knowledge of Python or R for data analysis\n\nSoft Skills:\n\nStrong analytical and problem-solving skills\n\nExcellent communication and presentation abilities\n\nAttention to detail and accuracy\n\nAbility to work independently and in a team environment\n\nQualifications:\n\nBachelor\u2019s degree in Data Science, Statistics, Computer Science, or a related field\n\n3\u20134 years of hands-on experience in data analysis or a related role",
+        "technical_skills": [
+            "python",
+            "sql",
+            "data analysis"
+        ],
+        "soft_skills": [
+            "communication"
+        ],
+        "experience_level": "Mid-level",
+        "insight": "Assess the current needs and goals of companies and partners\n\nAssess the expected results of the work\n\nAnalyze data and analyze results using analytics and machine learning techniques\n\nAnalyze and analyze data over time using statistics and statistical analysis\n\nAnalyze and analyze data across a variety of organizational platforms\n\nAssess and analyze data across a variety of systems\n\nProvide relevant analytic, statistical, and social commentary\n\nProvide and interpret data with a view to improving the economic, social, and environmental impact of the company\n\nAssess data by analyzing data from multiple organizations\n\nDemonstrate knowledge of the data, methodology, and data management practices of each organization\n\nAssess data by assessing data from multiple sources and using data from multiple sources in various analyses\n\nAssess data from multiple sources, including statistical analysis, using data from the company's IT data, and/or other data sources\n\nAssess data from multiple sources using structured data, including, but not limited to, Excel, Excel.NET, SaaS, NFS, and other databases\n\nAssess data through a spreadsheet with spreadsheet formatting, including, but not limited to, SQL, C++, Java, etc.\n\nAssess data"
+    },
+    {
+        "id": 2,
+        "timestamp": "2026-01-15T22:21:46.200790",
+        "original_text": "AI-Powered HR & Recruitment Tool\n\nSummary\nIntelligent AI system designed to analyze, evaluate, and optimize job descriptions to improve clarity, inclusivity, and candidate alignment. Leverages natural language processing and machine learning to extract key role requirements and provide actionable insights for recruiters and HR teams.\n\nCore Capabilities\n\nAnalyzes job descriptions for required skills, qualifications, and experience\n\nIdentifies biased or exclusionary language and suggests inclusive alternatives\n\nEvaluates readability, structure, and role clarity\n\nExtracts keywords for ATS and SEO optimization\n\nCompares job descriptions against industry standards and market trends\n\nEnsures compliance with hiring best practices\n\nTechnical Skills\n\nNatural Language Processing (NLP)\n\nMachine Learning Models\n\nText Classification & Entity Extraction\n\nBias Detection Algorithms\n\nKeyword & Semantic Analysis\n\nATS Optimization Techniques\n\nKey Achievements\n\nImproved job description quality and consistency across hiring teams\n\nIncreased candidate relevance and reduced mismatched applications\n\nReduced job posting creation and review time\n\nEnhanced diversity and inclusivity in job postings\n\nUse Cases\n\nTalent Acquisition Teams\n\nHuman Resources Departments\n\nRecruitment Platforms\n\nEnterprise Hiring Systems\n",
+        "technical_skills": [
+            "machine learning",
+            "nlp"
+        ],
+        "soft_skills": [],
+        "experience_level": "Mid-level",
+        "insight": "Find out what employers expect of you and the role you play in their organization.\n\nDesigns work groups to ensure that the most appropriate groups are being held together by people of the same background and experience.\n\nCollaborates with others to develop and implement new skills and techniques.\n\nDevelops a \"Risk-Based\" approach to management.\n\nDemonstrates strategic thinking, leadership skills, and interpersonal skills to gain value in the workplace\n\nManage and manage human resources.\n\nWorks on the project manager's behalf.\n\nAnalyzes job offers, reviews them, and makes recommendations.\n\nPrepares and delivers a list of recommended skills and training.\n\nIdentifies candidates for positions and reviews all of them.\n\nPrepares and delivers a list of available training and information.\n\nManage and manage the company's data and analytics resources.\n\nManages HR and CFO's database.\n\nManages the team's IT resources.\n\nManages the system's database.\n\nManages the management team's data and analytics resources.\n\nManages the data storage and monitoring infrastructure for the company's data center.\n\nManages all of the company's team members' data and"
+    }
+]
